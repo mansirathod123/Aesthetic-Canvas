@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Creative Canvas</title>
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Aesthetic Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar Controls -->
+        <div class="toolbar">
+            <h2>Aesthetic Studio</h2>
+            <p class="subtitle">Express your creativity</p>
+            <hr>
+
+            <!-- Color Palette -->
+            <div class="tool-section">
+                <label>Pastel Palette</label>
+                <div class="colors">
+                    <div class="color-picker active" style="background: #FFB7B2;" data-color="#FFB7B2"></div>
+                    <div class="color-picker" style="background: #FFDAC1;" data-color="#FFDAC1"></div>
+                    <div class="color-picker" style="background: #E2F0CB;" data-color="#E2F0CB"></div>
+                    <div class="color-picker" style="background: #B5EAD7;" data-color="#B5EAD7"></div>
+                    <div class="color-picker" style="background: #C7CEEA;" data-color="#C7CEEA"></div>
+                    <div class="color-picker" style="background: #333333;" data-color="#333333"></div>
+                </div>
+                <!-- Custom Color Picker -->
+                <input type="color" id="custom-color" value="#FFB7B2">
+            </div>
+
+            <!-- Brush Size -->
+            <div class="tool-section">
+                <label for="brush-size">Brush Size: <span id="size-val">8</span>px</label>
+                <input type="range" id="brush-size" min="2" max="50" value="8">
+            </div>
+
+            <!-- Actions -->
+            <div class="tool-section buttons">
+                <button id="clear-btn" class="btn btn-danger">Clear Canvas</button>
+                <button id="save-btn" class="btn btn-success">Save Artwork</button>
+            </div>
+        </div>
+
+        <!-- Main Canvas Area -->
+        <div class="canvas-container">
+            <canvas id="paint-canvas"></canvas>
+        </div>
+    </div>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+</body>
+</html>
