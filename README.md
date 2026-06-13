@@ -13,4 +13,4 @@ Welcome to the Aesthetic-Canvas project! This is a frontend web development proj
 * **JavaScript:** For logic and interactivity.
 
 ## 🌐 Live Demo
-*(Coming soon - Linking it shortly!)
+https://mansirathod123.github.io/Aesthetic-Canvas/
